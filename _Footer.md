@@ -1,4 +1,4 @@
-HTML5-CSS3 is a Project of Alexis Miguel Jimenez Olivares created in 2016
+HTML5-CSS3 is a Project of Alexis Miguel Jimenez Olivares created in June 2016
 
 Copyright (c) 2016 Alexis Miguel Jimenez Olivares
 
