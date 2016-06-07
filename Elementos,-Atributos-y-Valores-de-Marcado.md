@@ -43,3 +43,14 @@ Supongamos el siguiente ejemplo:
      </a>`
 
 el elemento a es el padre, y el elemento img es el hijo del elemento a.
+
+En el siguiente ejemplo notaras que los elementos no están anidados correctamente.
+  `<a href="">
+
+        <p>
+
+       </a>
+
+    </p>`
+
+Debes de tener cuidado de anidarlos correctamente.
