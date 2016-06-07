@@ -29,3 +29,17 @@ Los atributos contienen información acerca del contenido en el documento. El va
 `<a href="http://www.google.com"> Texto del link que te dirige a google.com</a>`
 
 en este caso. `<a` **href**="_http_"`>` lo marcado en negritas es el atributo  y el texto en italicas que se encuentra dentro de las comillas dobles se refiere al valor de dicho atributo.
+
+## Padres e hijos
+
+Si un elemento contiene otro elemento dentro a este segundo se le llama hijo y al primero se le llama padre.
+
+Supongamos el siguiente ejemplo:
+
+    `<a href="">
+
+        <img src="" alt="">
+
+     </a>`
+
+el elemento a es el padre, y el elemento img es el hijo del elemento a.
